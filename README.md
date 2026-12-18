@@ -11,7 +11,7 @@ Document parsing for Bengali, Banglish (mixed Bengali-English) and English: PDFs
 ## Quick start
 
 ```bash
-pip install -e .[test]
+pip install -e ".[test]"   # or: uv pip install -e ".[test]"
 # start Chandra on vLLM (see src/docpipe/config.py for the expected endpoint and settings)
 docpipe parse file.pdf -o out/
 pytest tests
